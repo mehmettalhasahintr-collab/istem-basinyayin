@@ -19,6 +19,13 @@
 @media(max-width:760px){.footer-top{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;align-items:flex-start}.footer-links{grid-template-columns:1fr 1fr}}
 
 </style></head><body><div class="topline"></div><header class="site-header"><div class="head-inner"><a href="index.html"><img class="logo" alt="İSTEM Basın-Yayın logosu" src="/ChatGPT%20G%C3%B6rseli%2026%20Kas%202026%2020_54_56.png"></a><a class="brand" href="index.html">İSTEM Koleji<small>Basın-Yayın · Okul Gazetesi</small></a><button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false" onclick="const m=document.querySelector('.menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">☰</button><nav class="menu"><a href="index.html">Ana Sayfa</a><a href="haberler.html">Haberler</a><a href="roportajlar.html">Röportajlar</a><a href="edebiyat-kosesi.html">Edebiyat Köşesi</a><a href="okulumuz.html">Okulumuz</a><a href="galeri.html">Galeri</a><a href="kulubumuz.html">Kulübümüz</a><a href="uyelerimiz.html">Üyelerimiz</a><a href="iletisim.html">İletişim</a></nav></div></header><main class="wrap"><section class="page-intro"><div class="kicker">Ekibimiz · 2026</div><h1>Üyelerimiz<span style="color:var(--red)">.</span></h1><p>Her satırında ayrı bir fikir, her sayfasında ortak bir emek. İSTEM Basın-Yayın Kulübü'nün hikâyesi, birlikte üreten bu ekiple şekilleniyor.</p></section>
+<section class="advisors" aria-labelledby="advisor-title">
+  <div class="advisor-heading"><div><div class="kicker">Rehberimiz</div><h2 id="advisor-title">Danışman Öğretmen</h2></div><span class="advisor-count">01 · EĞİTİM DANIŞMANI</span></div>
+  <article class="advisor-card">
+    <img src="/1556961811531.jpg" alt="Danışman öğretmen Ahmet Höbek" loading="lazy">
+    <div class="advisor-info"><span class="advisor-label">DANIŞMAN ÖĞRETMENİMİZ</span><h3>Ahmet Höbek</h3><p>İSTEM Basın-Yayın Kulübü</p></div>
+  </article>
+</section>
 <section class="roster" aria-label="Kulüp üyeleri">
   <div class="roster-top"><span>İSTEM BASIN-YAYIN</span><span>EKİP KADROSU</span></div>
   <ol class="member-list">
@@ -37,6 +44,16 @@
   <div class="roster-foot"><span>MERAK ET · ARAŞTIR · ANLAT</span><span>11 ÜYE / TEK EKİP</span></div>
 </section>
 <style>
+.advisors{margin:34px 0 52px}
+.advisor-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:16px;margin-bottom:20px}
+.advisor-heading h2{font:clamp(30px,4vw,42px)/1.05 Georgia,serif;margin:9px 0 0}
+.advisor-count{font-size:10px;letter-spacing:.14em;color:var(--muted);font-weight:bold;padding-bottom:5px}
+.advisor-card{display:flex;align-items:center;gap:25px;background:var(--white);border:1px solid var(--line);padding:20px;max-width:650px}
+.advisor-card img{width:138px;height:158px;object-fit:cover;object-position:center 25%;filter:saturate(.82)}
+.advisor-label{font-size:10px;letter-spacing:.16em;color:var(--red);font-weight:bold}
+.advisor-info h3{font:32px/1.1 Georgia,serif;margin:10px 0}
+.advisor-info p{font:15px Georgia,serif;color:var(--muted);margin:0}
+@media(max-width:600px){.advisor-card{gap:16px;padding:14px}.advisor-card img{width:108px;height:128px}.advisor-info h3{font-size:25px}.advisor-count{font-size:9px}}
 .roster{margin:38px 0 70px;background:var(--white);border:1px solid var(--line);padding:26px 34px 20px}
 .roster-top,.roster-foot{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:10px;font-weight:bold;letter-spacing:.17em}
 .roster-top{padding-bottom:17px;border-bottom:1px solid var(--line)}
